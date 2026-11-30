@@ -12,7 +12,7 @@ B.Tech Artificial Intelligence student at NIT Surat (2025–2029). I build resea
 - Write-ups: [LinkedIn](https://www.linkedin.com/in/upadhyay-maitri/)
 
 ## Open source
-- **xbrlkit:** found and reported a silent data-loss bug on Indian NSE filings, fixed by the maintainer in v0.23.0, and I tested the fix ([#111](https://github.com/RoboFinSystems/xbrlkit/issues/111)); then two merged pull requests: re-dating mis-dated XBRL contexts ([#122](https://github.com/RoboFinSystems/xbrlkit/pull/122), released in v0.26.0) and Windows portability ([#129](https://github.com/RoboFinSystems/xbrlkit/pull/129), released in v0.26.1)
+- **xbrlkit:** found and reported a silent data-loss bug on Indian NSE filings, fixed by the maintainer in v0.23.0, and I tested the fix ([#111](https://github.com/RoboFinSystems/xbrlkit/issues/111)); then four merged pull requests: re-dating mis-dated XBRL contexts ([#122](https://github.com/RoboFinSystems/xbrlkit/pull/122), released in v0.26.0), Windows portability ([#129](https://github.com/RoboFinSystems/xbrlkit/pull/129), released in v0.26.1), an export-encoding fix and a time limit for a test that could hang ([#131](https://github.com/RoboFinSystems/xbrlkit/pull/131)), and a Windows CI job ([#132](https://github.com/RoboFinSystems/xbrlkit/pull/132))
 - **TheAlgorithms/Python:** fixed the comparison in the treap `split()` ([#14762](https://github.com/TheAlgorithms/Python/pull/14762), merged)
 - **VirtualiZarr:** added an `nrefs()` method to the dataset accessor ([#1029](https://github.com/zarr-developers/VirtualiZarr/pull/1029), merged)
 - **Terminal-Arcade:** added a dungeon door game ([#52](https://github.com/Yugo206/Terminal-Arcade/pull/52), merged)
