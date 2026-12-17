@@ -37,4 +37,4 @@ Python · SQL · pandas/NumPy · SQLite · MySQL · XBRL · LLM APIs · pytest �
 
 Member of Nexus (technical club, NIT Surat). Open to research internships in AI/ML, document understanding and quantitative finance.
 
-<!-- last-updated: 2026-12-17T02:07:00Z -->
+<!-- last-updated: 2026-12-17T05:51:40Z -->
