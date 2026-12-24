@@ -2,23 +2,16 @@
 
 B.Tech Artificial Intelligence student at NIT Surat (2025–2029). I build research tools where the data has to be right before the results mean anything.
 
-**Interests:** document understanding with LLMs · data quality and verification · reproducible empirical finance
+**Interests:** evaluation of AI coding agents · document understanding with LLMs · data quality and verification · reproducible empirical finance
 
 ## Research
+**[When Permissions Change: Do AI Coding Agents Follow the Latest Rule?](https://github.com/maitriupadhyay03-cell/coding-agent-permission-changes)** (Dec 2026): 24 tasks and 912 planned runs with Codex CLI and Claude Code, with and without enforcement by the operating system. Report, code and results are public.
+
 **Point-in-time equity research platform: Indian mid and small caps** (Jul 2026 – present, private repository)
 - Reads financial results from exchange filing PDFs with a vision LLM, every value checked against an independent second source
 - Tests for look-ahead bias against real exchange release times
 - Reproducible builds: SHA-256 manifests for every input and a 1,000+ entry design log
 - Write-ups on LinkedIn: [checking an LLM PDF reader against a second source](https://www.linkedin.com/feed/update/urn:li:activity:7528309964621291520/) · [from a parser bug report to merged xbrlkit fixes](https://www.linkedin.com/feed/update/urn:li:activity:7534142967801012225/) · [why free price APIs break reproducible backtests](https://www.linkedin.com/feed/update/urn:li:activity:7482271291270549504/)
-
-**AgentScope: Evaluating Permission Compliance in AI Coding Agents**  
-*Independent AI Safety Research | December 2026 – Present*
-
-Investigating how reliably AI coding agents respect changing user permissions during multi-turn coding sessions. The study compares Codex CLI and Claude Code under plain-language and OS-enforced permissions, using isolated virtual machines, kernel-level audit logs, and automated compliance checks.
-
-The evaluation framework is being developed with assistance from AI coding tools.
-
-Repository currently private while the study is underway. Research write-up planned for January 2027.
 
 ## Open source
 - **xbrlkit:** found and reported a silent data-loss bug on Indian NSE filings, fixed by the maintainer in v0.23.0, and I tested the fix ([#111](https://github.com/RoboFinSystems/xbrlkit/issues/111)); then sixteen merged pull requests: re-dating mis-dated XBRL contexts ([#122](https://github.com/RoboFinSystems/xbrlkit/pull/122), released in v0.26.0), Windows portability ([#129](https://github.com/RoboFinSystems/xbrlkit/pull/129), released in v0.26.1), an export-encoding fix and a time limit for a test that could hang ([#131](https://github.com/RoboFinSystems/xbrlkit/pull/131)), a Windows CI job ([#132](https://github.com/RoboFinSystems/xbrlkit/pull/132)), offline loading of Indian NSE results filings through a hash-checked taxonomy registry ([#140](https://github.com/RoboFinSystems/xbrlkit/pull/140), released in v0.27.0), resolving that taxonomy for a filing loaded by URL ([#142](https://github.com/RoboFinSystems/xbrlkit/pull/142), released in v0.27.1), registering NSE's integrated-filing taxonomies ([#146](https://github.com/RoboFinSystems/xbrlkit/pull/146), released in v0.27.2), refusing a load that would leave facts undefined ([#149](https://github.com/RoboFinSystems/xbrlkit/pull/149), released in v0.29.0), a test switch that turns a skipped database-engine test into a failure ([#155](https://github.com/RoboFinSystems/xbrlkit/pull/155)), and keeping segment members that the taxonomy never declares, counted by axis ([#158](https://github.com/RoboFinSystems/xbrlkit/pull/158)). I also found and [reported a bug](https://github.com/RoboFinSystems/xbrlkit/issues/162) that could leave a filing with all its facts undefined. [The fix](https://github.com/RoboFinSystems/xbrlkit/pull/163) (released in v0.30.0) raises a clear error when a taxonomy package points to a missing schema file. Two more followed: undeclared members keep their member role and unreadable members are counted ([#166](https://github.com/RoboFinSystems/xbrlkit/pull/166), released in v0.30.1), and only genuine dimension members are marked as domain members ([#170](https://github.com/RoboFinSystems/xbrlkit/pull/170), released in v0.30.2). On 21 December two more were merged: NSE results and balance sheets are now found as primary statements by their role names ([#174](https://github.com/RoboFinSystems/xbrlkit/pull/174)), and the Tavi export keeps axes and members that sit outside any table ([#175](https://github.com/RoboFinSystems/xbrlkit/pull/175)).
