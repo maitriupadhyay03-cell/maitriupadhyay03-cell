@@ -20,8 +20,8 @@ I studied how five AI models in coding agents (Codex CLI and Claude Code) respon
 Jul 2026 – present · private code
 
 - **Document AI:** reads financial results from NSE and BSE filing PDFs with a vision LLM. On 3,053 selected difficult cells, 5 of its values and 18 official XBRL values disagreed with the printed page
-- **Data quality:** found that third-party figures labeled "standalone" were actually consolidated for 193 of 808 companies
-- **Look-ahead control:** rejected a data-availability rule after finding 462 filings where it would have used results before they were public
+- **Data quality:** checked my "standalone" data against exchange filings, found consolidated figures mixed in for 193 of 808 companies, and moved the platform to filing-based data
+- **Look-ahead control:** rejected a "board date + 7 days" rule because it was earlier than the recorded release for 462 of 23,013 filings
 - **Research app:** designed and directed the development of a private Streamlit app on a separate data service, with stock rankings, company comparison, portfolio accounting and benchmark tracking. Built with AI coding tools; 1,100+ automated tests on synthetic data
 - **Forward test:** strategy version 1 was frozen on 8 December 2026, and paper trading without real money started on 31 December 2026 ([public hash commitments](https://github.com/maitriupadhyay03-cell/equity-research-commitments))
 
@@ -69,4 +69,4 @@ Python · SQL · pandas/NumPy · SQLite · Streamlit · XBRL · LLM APIs · pyte
 
 Member of Nexus (technical club, NIT Surat).
 
-<!-- last-updated: 2027-01-01T17:43:03Z -->
+<!-- last-updated: 2027-01-01T16:33:29Z -->
